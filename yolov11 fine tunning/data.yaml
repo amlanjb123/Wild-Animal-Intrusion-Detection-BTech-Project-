@@ -1,0 +1,13 @@
+train: D:\New folder\Animal Recognition.v4i.yolov11\train\images
+val: D:\New folder\Animal Recognition.v4i.yolov11\valid\images
+test: D:\New folder\Animal Recognition.v4i.yolov11\test\images
+
+nc: 10
+names: ['Bird', 'Cats', 'Cow', 'Deer', 'Dog', 'Elephant', 'Giraffle', 'Person', 'Pig', 'Sheep']
+
+roboflow:
+  workspace: fixed-dataset
+  project: animal-recognition-2xjbx
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fixed-dataset/animal-recognition-2xjbx/dataset/4
